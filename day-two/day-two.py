@@ -4,7 +4,6 @@ def dayTwoPartOne(line: str) -> int:
     waypoints = "roygbv"
     last_index, i, j, count = 0, 0, 1, 0
 
-
     while i < len(line) - 1: 
         if j == len(waypoints) - 1:
             waypoints += waypoints
@@ -37,7 +36,6 @@ print("*" * 23)
 print("* Advent of Code 2026 *")
 print("*       Day Two       *")
 print("*" * 23)
-print("*   Part One:", dayTwoPartOne(line), " " * 2, "*")
-print("*   Part Two:", dayTwoPartTwo(line), " " * 2, "*")
-
+print("*   Part One:", dayTwoPartOne(line), "   *")
+print("*   Part Two:", dayTwoPartTwo(line), "   *")
 print("*" * 23)

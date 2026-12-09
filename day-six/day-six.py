@@ -1,0 +1,7 @@
+print("*" * 23)
+print("* Advent of Code 2026 *")
+print("*       Day Six       *")
+print("*" * 23)
+print("*   Part One:", "        *")
+print("*   Part Two:", "        *")
+print("*" * 23)
